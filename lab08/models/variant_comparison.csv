@@ -1,0 +1,8 @@
+Variant,Accuracy_%,Size_MB,Batch_Latency_ms,Single_Latency_ms
+Baseline (FP32),91.67,3.883,29.6,0.514
+Pruned (95% FP32),91.83,3.883,29.23,0.535
+Distilled (FP32),89.46,0.408,9.38,0.334
+Dynamic Quant (INT8),91.72,1.188,28.75,0.558
+Static Quant (INT8),91.78,0.985,11.62,0.453
+Pruned + Static Quant,91.93,0.985,11.0,0.453
+Distilled + Static Quant,89.37,0.112,8.74,0.412
