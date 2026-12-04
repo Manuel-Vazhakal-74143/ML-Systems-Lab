@@ -1,0 +1,21 @@
+{
+  "country_grid": "POL (Poland)",
+  "training": {
+    "workload": "1-Epoch Training (60,000 samples, batch_size=128)",
+    "duration_s": 62.943,
+    "energy_kwh": 0.00022788,
+    "cpu_energy_kwh": 5.306e-05,
+    "ram_energy_kwh": 0.00017483,
+    "emissions_kg_co2e": 0.00013413,
+    "emissions_g_co2e": 0.13413
+  },
+  "inference": {
+    "workload": "Single-Sample Inference (1000 samples, batch_size=1)",
+    "duration_s": 0.341,
+    "energy_kwh": 1.26e-06,
+    "cpu_energy_kwh": 3.1e-07,
+    "ram_energy_kwh": 9.5e-07,
+    "emissions_kg_co2e": 7.4e-07,
+    "emissions_g_co2e": 0.00074
+  }
+}

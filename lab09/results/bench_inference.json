@@ -1,0 +1,105 @@
+{
+  "task2_single_sample": {
+    "p50_ms": 0.3791,
+    "p95_ms": 0.439,
+    "p99_ms": 0.475,
+    "mean_ms": 0.3867,
+    "std_ms": 0.0238,
+    "first_cold_ms": 12.5709,
+    "warmup_mean_ms": 1.6439
+  },
+  "task3_throughput": [
+    {
+      "batch_size": 1,
+      "p50_ms": 0.323,
+      "throughput_samples_s": 3098.87
+    },
+    {
+      "batch_size": 2,
+      "p50_ms": 0.485,
+      "throughput_samples_s": 4126.1
+    },
+    {
+      "batch_size": 4,
+      "p50_ms": 0.729,
+      "throughput_samples_s": 5487.08
+    },
+    {
+      "batch_size": 8,
+      "p50_ms": 1.238,
+      "throughput_samples_s": 6461.48
+    },
+    {
+      "batch_size": 16,
+      "p50_ms": 2.321,
+      "throughput_samples_s": 6892.2
+    },
+    {
+      "batch_size": 32,
+      "p50_ms": 10.615,
+      "throughput_samples_s": 3014.56
+    },
+    {
+      "batch_size": 64,
+      "p50_ms": 20.535,
+      "throughput_samples_s": 3116.65
+    },
+    {
+      "batch_size": 128,
+      "p50_ms": 40.022,
+      "throughput_samples_s": 3198.25
+    }
+  ],
+  "task4_thread_scaling": [
+    {
+      "threads": 1,
+      "p50_ms": 39.475,
+      "speedup": 1.0,
+      "ideal_speedup": 1
+    },
+    {
+      "threads": 2,
+      "p50_ms": 23.467,
+      "speedup": 1.682,
+      "ideal_speedup": 2
+    },
+    {
+      "threads": 4,
+      "p50_ms": 15.559,
+      "speedup": 2.537,
+      "ideal_speedup": 4
+    },
+    {
+      "threads": 8,
+      "p50_ms": 15.089,
+      "speedup": 2.616,
+      "ideal_speedup": 8
+    },
+    {
+      "threads": 12,
+      "p50_ms": 13.06,
+      "speedup": 3.023,
+      "ideal_speedup": 12
+    }
+  ],
+  "task7_runtime_comparison": {
+    "pytorch_fp32": {
+      "p50_ms": 0.3582,
+      "p95_ms": 0.9215,
+      "p99_ms": 3.3382,
+      "mean_ms": 0.5303,
+      "std_ms": 0.7606
+    },
+    "onnx_runtime_fp32": {
+      "p50_ms": 0.1467,
+      "p95_ms": 0.1674,
+      "p99_ms": 0.1934,
+      "mean_ms": 0.1492,
+      "std_ms": 0.0122
+    },
+    "mean_diff_ms": 0.3811,
+    "combined_std_ms": 0.7607,
+    "speedup_p50": 2.442,
+    "exceeds_run_to_run_variation": false
+  }
+}

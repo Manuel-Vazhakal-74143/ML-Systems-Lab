@@ -1,0 +1,64 @@
+{
+  "cpu_model": "AMD Ryzen 5 PRO 5650U",
+  "peak_gflops_base": 441.6,
+  "peak_gflops_boost": 806.4,
+  "peak_bw_gbs": 51.2,
+  "ridge_point_flops_per_byte": 8.62,
+  "matmul": [
+    {
+      "workload": "MatMul 128x128",
+      "n": 128,
+      "p50_ms": 0.025,
+      "arithmetic_intensity": 21.33,
+      "achieved_gflops": 167.59,
+      "pct_peak_base": 37.95,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 256x256",
+      "n": 256,
+      "p50_ms": 0.0954,
+      "arithmetic_intensity": 42.67,
+      "achieved_gflops": 351.67,
+      "pct_peak_base": 79.64,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 512x512",
+      "n": 512,
+      "p50_ms": 0.6769,
+      "arithmetic_intensity": 85.33,
+      "achieved_gflops": 396.55,
+      "pct_peak_base": 89.8,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 1024x1024",
+      "n": 1024,
+      "p50_ms": 5.2459,
+      "arithmetic_intensity": 170.67,
+      "achieved_gflops": 409.37,
+      "pct_peak_base": 92.7,
+      "classification": "Compute-Bound"
+    },
+    {
+      "workload": "MatMul 2048x2048",
+      "n": 2048,
+      "p50_ms": 49.7814,
+      "arithmetic_intensity": 341.33,
+      "achieved_gflops": 345.11,
+      "pct_peak_base": 78.15,
+      "classification": "Compute-Bound"
+    }
+  ],
+  "elementwise_add": {
+    "workload": "ElemWise Add (N=20,000,000)",
+    "n_elements": 20000000,
+    "p50_ms": 28.2657,
+    "arithmetic_intensity": 0.0833,
+    "achieved_bw_gbs": 8.49,
+    "achieved_gflops": 0.708,
+    "pct_peak_bw": 16.58,
+    "classification": "Memory-Bound"
+  }
+}
