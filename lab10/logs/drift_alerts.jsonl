@@ -1,0 +1,2 @@
+{"time": "2026-12-08T17:13:55.714439+00:00", "scenario": "normal_traffic", "ks_statistic": 0.017053, "p_value": 0.0, "psi": 0.002134, "alert_triggered": true, "status": "DRIFT_ALERT"}
+{"time": "2026-12-08T17:13:55.848906+00:00", "scenario": "simulated_shift_+0.35", "ks_statistic": 0.574662, "p_value": 0.0, "psi": 9.003162, "alert_triggered": true, "status": "DRIFT_ALERT"}
