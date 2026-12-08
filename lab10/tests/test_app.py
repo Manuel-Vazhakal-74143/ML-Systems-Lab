@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")
 
 import app as service
 
-LAB8_ACCURACY = 0.9167
+LAB8_ACCURACY = 0.9999
 REGRESSION_THRESHOLD = LAB8_ACCURACY - 0.02
 
 
